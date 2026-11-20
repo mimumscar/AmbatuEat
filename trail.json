@@ -1,0 +1,9 @@
+{
+  "title": "Jalur latihan dua tempat",
+  "area": "Kawasan uji",
+  "distance_m": 800,
+  "stops": [
+    {"id":"titik-a","place_name":"Tempat simulasi A","latitude":-7.80,"longitude":110.36,"food_ids":["food-demo-1"]},
+    {"id":"titik-b","place_name":"Tempat simulasi B","latitude":-7.81,"longitude":110.37,"food_ids":["food-demo-2"]}
+  ]
+}

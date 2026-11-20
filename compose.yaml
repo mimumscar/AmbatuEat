@@ -1,0 +1,41 @@
+name: ambatueat
+services:
+  core:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    mem_limit: 256m
+    cpus: 0.5
+    volumes:
+      - database:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+  gateway:
+    image: nginx:stable-alpine
+    restart: unless-stopped
+    mem_limit: 64m
+    cpus: 0.25
+    ports: ["127.0.0.1:80:80"]
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      core:
+        condition: service_healthy
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    profiles: ["public"]
+    network_mode: host
+    restart: unless-stopped
+    mem_limit: 128m
+    cpus: 0.25
+    env_file: .env
+    command: ["tunnel", "--no-autoupdate", "run"]
+    depends_on: [gateway]
+volumes:
+  database:
