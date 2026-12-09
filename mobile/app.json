@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "AmbatuEat",
+    "slug": "ambatueat",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "id.ambatueat.mobile"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-splash-screen",
+      ["expo-location", {
+        "locationWhenInUsePermission": "AmbatuEat memakai lokasi saat aplikasi terbuka untuk menemukan tempat makan terdekat."
+      }]
+    ]
+  }
+}

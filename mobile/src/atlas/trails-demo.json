@@ -1,0 +1,354 @@
+[
+  {
+    "id": "demo-ambon",
+    "version_id": "demo-ambon-v1",
+    "title": "Rute simulasi Ambon",
+    "area": "Ambon",
+    "distance_m": 1292,
+    "route_quality": "unverified",
+    "geometry": null,
+    "stops": [
+      {
+        "id": "place-15",
+        "place_name": "[DEMO] Warung Papeda Batu Merah",
+        "latitude": -3.6914,
+        "longitude": 128.1917,
+        "food_ids": []
+      },
+      {
+        "id": "place-16",
+        "place_name": "[DEMO] Dapur Papeda Mardika",
+        "latitude": -3.6932,
+        "longitude": 128.1802,
+        "food_ids": []
+      }
+    ],
+    "is_demo": true
+  },
+  {
+    "id": "demo-denpasar",
+    "version_id": "demo-denpasar-v1",
+    "title": "Rute simulasi Denpasar",
+    "area": "Denpasar",
+    "distance_m": 3158,
+    "route_quality": "unverified",
+    "geometry": null,
+    "stops": [
+      {
+        "id": "place-11",
+        "place_name": "[DEMO] Warung Sate Lilit Renon",
+        "latitude": -8.6692,
+        "longitude": 115.2388,
+        "food_ids": []
+      },
+      {
+        "id": "place-12",
+        "place_name": "[DEMO] Kedai Nasi Campur Bali Dauh Puri",
+        "latitude": -8.6567,
+        "longitude": 115.213,
+        "food_ids": []
+      }
+    ],
+    "is_demo": true
+  },
+  {
+    "id": "demo-makassar",
+    "version_id": "demo-makassar-v1",
+    "title": "Rute simulasi Makassar",
+    "area": "Makassar",
+    "distance_m": 946,
+    "route_quality": "unverified",
+    "geometry": null,
+    "stops": [
+      {
+        "id": "place-13",
+        "place_name": "[DEMO] Dapur Coto Somba Opu",
+        "latitude": -5.1384,
+        "longitude": 119.4085,
+        "food_ids": []
+      },
+      {
+        "id": "place-14",
+        "place_name": "[DEMO] Kedai Pisang Epe Losari",
+        "latitude": -5.1469,
+        "longitude": 119.4082,
+        "food_ids": []
+      }
+    ],
+    "is_demo": true
+  },
+  {
+    "id": "demo-padang",
+    "version_id": "demo-padang-v1",
+    "title": "Rute simulasi Padang",
+    "area": "Padang",
+    "distance_m": 959,
+    "route_quality": "unverified",
+    "geometry": null,
+    "stops": [
+      {
+        "id": "place-9",
+        "place_name": "[DEMO] Rumah Makan Rendang Ganting",
+        "latitude": -0.9551,
+        "longitude": 100.3668,
+        "food_ids": []
+      },
+      {
+        "id": "place-10",
+        "place_name": "[DEMO] Dapur Rendang Pondok",
+        "latitude": -0.9505,
+        "longitude": 100.3595,
+        "food_ids": []
+      }
+    ],
+    "is_demo": true
+  },
+  {
+    "id": "demo-palembang",
+    "version_id": "demo-palembang-v1",
+    "title": "Rute simulasi Palembang",
+    "area": "Palembang",
+    "distance_m": 1740,
+    "route_quality": "unverified",
+    "geometry": null,
+    "stops": [
+      {
+        "id": "place-7",
+        "place_name": "[DEMO] Dapur Pempek Seberang",
+        "latitude": -2.9913,
+        "longitude": 104.7614,
+        "food_ids": []
+      },
+      {
+        "id": "place-8",
+        "place_name": "[DEMO] Kedai Tekwan Musi",
+        "latitude": -2.982,
+        "longitude": 104.7488,
+        "food_ids": []
+      }
+    ],
+    "is_demo": true
+  },
+  {
+    "id": "demo-surabaya",
+    "version_id": "demo-surabaya-v1",
+    "title": "Rute simulasi Surabaya",
+    "area": "Surabaya",
+    "distance_m": 668,
+    "route_quality": "unverified",
+    "geometry": null,
+    "stops": [
+      {
+        "id": "place-5",
+        "place_name": "[DEMO] Warung Rawon Tunjungan",
+        "latitude": -7.2602,
+        "longitude": 112.7416,
+        "food_ids": []
+      },
+      {
+        "id": "place-6",
+        "place_name": "[DEMO] Kedai Rawon Peneleh",
+        "latitude": -7.2546,
+        "longitude": 112.7394,
+        "food_ids": []
+      }
+    ],
+    "is_demo": true
+  },
+  {
+    "id": "demo-yogyakarta",
+    "version_id": "demo-yogyakarta-v1",
+    "title": "Rute simulasi Yogyakarta",
+    "area": "Yogyakarta",
+    "distance_m": 1744,
+    "route_quality": "unverified",
+    "geometry": null,
+    "stops": [
+      {
+        "id": "place-1",
+        "place_name": "[DEMO] Dapur Gudeg Selatan",
+        "latitude": -7.805,
+        "longitude": 110.365,
+        "food_ids": []
+      },
+      {
+        "id": "place-2",
+        "place_name": "[DEMO] Warung Sate Timur",
+        "latitude": -7.8,
+        "longitude": 110.38,
+        "food_ids": []
+      }
+    ],
+    "is_demo": true
+  },
+  {
+    "id": "official-demo-jogja-sarapan",
+    "version_id": "official-demo-jogja-sarapan-v1",
+    "title": "Sarapan Gudeg dan Bakmi",
+    "area": "Yogyakarta",
+    "distance_m": 2834,
+    "route_quality": "unverified",
+    "geometry": null,
+    "is_demo": true,
+    "stops": [
+      {
+        "id": "place-1",
+        "place_name": "Dapur Gudeg Selatan",
+        "latitude": -7.805,
+        "longitude": 110.365,
+        "food_ids": []
+      },
+      {
+        "id": "place-3",
+        "place_name": "Kedai Bakmi Utara",
+        "latitude": -7.78,
+        "longitude": 110.37,
+        "food_ids": []
+      }
+    ]
+  },
+  {
+    "id": "official-demo-jogja-sore",
+    "version_id": "official-demo-jogja-sore-v1",
+    "title": "Dari Sate ke Angkringan",
+    "area": "Yogyakarta",
+    "distance_m": 3351,
+    "route_quality": "unverified",
+    "geometry": null,
+    "is_demo": true,
+    "stops": [
+      {
+        "id": "place-2",
+        "place_name": "Warung Sate Timur",
+        "latitude": -7.8,
+        "longitude": 110.38,
+        "food_ids": []
+      },
+      {
+        "id": "place-4",
+        "place_name": "Angkringan Barat",
+        "latitude": -7.795,
+        "longitude": 110.35,
+        "food_ids": []
+      }
+    ]
+  },
+  {
+    "id": "official-demo-jogja-keliling",
+    "version_id": "official-demo-jogja-keliling-v1",
+    "title": "Keliling Dapur dan Angkringan Jogja",
+    "area": "Yogyakarta",
+    "distance_m": 7237,
+    "route_quality": "unverified",
+    "geometry": null,
+    "is_demo": true,
+    "stops": [
+      {
+        "id": "place-1",
+        "place_name": "Dapur Gudeg Selatan",
+        "latitude": -7.805,
+        "longitude": 110.365,
+        "food_ids": []
+      },
+      {
+        "id": "place-4",
+        "place_name": "Angkringan Barat",
+        "latitude": -7.795,
+        "longitude": 110.35,
+        "food_ids": []
+      },
+      {
+        "id": "place-3",
+        "place_name": "Kedai Bakmi Utara",
+        "latitude": -7.78,
+        "longitude": 110.37,
+        "food_ids": []
+      },
+      {
+        "id": "place-2",
+        "place_name": "Warung Sate Timur",
+        "latitude": -7.8,
+        "longitude": 110.38,
+        "food_ids": []
+      }
+    ]
+  },
+  {
+    "id": "official-demo-musi",
+    "version_id": "official-demo-musi-v1",
+    "title": "Pempek dan Tekwan di Tepian Musi",
+    "area": "Palembang",
+    "distance_m": 1740,
+    "route_quality": "unverified",
+    "geometry": null,
+    "is_demo": true,
+    "stops": [
+      {
+        "id": "place-7",
+        "place_name": "Dapur Pempek Seberang",
+        "latitude": -2.9913,
+        "longitude": 104.7614,
+        "food_ids": []
+      },
+      {
+        "id": "place-8",
+        "place_name": "Kedai Tekwan Musi",
+        "latitude": -2.982,
+        "longitude": 104.7488,
+        "food_ids": []
+      }
+    ]
+  },
+  {
+    "id": "official-demo-losari",
+    "version_id": "official-demo-losari-v1",
+    "title": "Coto dan Pisang Epe Losari",
+    "area": "Makassar",
+    "distance_m": 946,
+    "route_quality": "unverified",
+    "geometry": null,
+    "is_demo": true,
+    "stops": [
+      {
+        "id": "place-13",
+        "place_name": "Dapur Coto Somba Opu",
+        "latitude": -5.1384,
+        "longitude": 119.4085,
+        "food_ids": []
+      },
+      {
+        "id": "place-14",
+        "place_name": "Kedai Pisang Epe Losari",
+        "latitude": -5.1469,
+        "longitude": 119.4082,
+        "food_ids": []
+      }
+    ]
+  },
+  {
+    "id": "official-demo-ambon",
+    "version_id": "official-demo-ambon-v1",
+    "title": "Papeda dan Kuah Kuning Ambon",
+    "area": "Ambon",
+    "distance_m": 1292,
+    "route_quality": "unverified",
+    "geometry": null,
+    "is_demo": true,
+    "stops": [
+      {
+        "id": "place-15",
+        "place_name": "Warung Papeda Batu Merah",
+        "latitude": -3.6914,
+        "longitude": 128.1917,
+        "food_ids": []
+      },
+      {
+        "id": "place-16",
+        "place_name": "Dapur Papeda Mardika",
+        "latitude": -3.6932,
+        "longitude": 128.1802,
+        "food_ids": []
+      }
+    ]
+  }
+]

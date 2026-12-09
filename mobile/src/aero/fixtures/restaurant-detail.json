@@ -1,0 +1,65 @@
+{
+  "data": {
+    "id": 1,
+    "name": "[DEMO] Dapur Gudeg Selatan",
+    "address": "Alamat simulasi 01, Yogyakarta",
+    "city": "Yogyakarta",
+    "location": {
+      "latitude": -7.805,
+      "longitude": 110.365
+    },
+    "opening_hours": "Contoh: Senin-Minggu 08.00-20.00 WIB",
+    "timezone": "Asia/Jakarta",
+    "price_range": {
+      "min": 18000,
+      "max": 25000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "updated_at": "2026-11-15T00:00:00Z",
+    "menus": [
+      {
+        "id": 1,
+        "restaurant_id": 1,
+        "name": "Gudeg porsi contoh",
+        "price": {
+          "amount": 25000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring simulasi",
+        "is_available": true,
+        "is_demo": true,
+        "food": {
+          "id": 1,
+          "name": "Gudeg",
+          "origin_region": "Wilayah contoh",
+          "cultural_story": "Contoh kolom cerita gudeg. Isi dengan narasi bersumber sebelum publikasi.",
+          "story_source": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 2,
+        "restaurant_id": 1,
+        "name": "Paket nasi contoh",
+        "price": {
+          "amount": 18000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring simulasi",
+        "is_available": true,
+        "is_demo": true,
+        "food": {
+          "id": 2,
+          "name": "Nasi lauk",
+          "origin_region": "Wilayah contoh",
+          "cultural_story": null,
+          "story_source": null
+        },
+        "nutrition": null
+      }
+    ]
+  }
+}

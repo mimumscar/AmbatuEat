@@ -1,0 +1,94 @@
+{
+  "data": [
+    {
+      "id": 4,
+      "name": "[DEMO] Angkringan Barat",
+      "address": "Alamat simulasi 04, Yogyakarta",
+      "city": "Yogyakarta",
+      "location": {
+        "latitude": -7.795,
+        "longitude": 110.35
+      },
+      "opening_hours": "Contoh: Senin-Minggu 18.00-23.00 WIB",
+      "timezone": "Asia/Jakarta",
+      "price_range": {
+        "min": 5000,
+        "max": 6000,
+        "currency": "IDR"
+      },
+      "is_verified": false,
+      "is_demo": true,
+      "photo_url": null,
+      "updated_at": "2026-11-15T00:00:00Z"
+    },
+    {
+      "id": 1,
+      "name": "[DEMO] Dapur Gudeg Selatan",
+      "address": "Alamat simulasi 01, Yogyakarta",
+      "city": "Yogyakarta",
+      "location": {
+        "latitude": -7.805,
+        "longitude": 110.365
+      },
+      "opening_hours": "Contoh: Senin-Minggu 08.00-20.00 WIB",
+      "timezone": "Asia/Jakarta",
+      "price_range": {
+        "min": 18000,
+        "max": 25000,
+        "currency": "IDR"
+      },
+      "is_verified": false,
+      "is_demo": true,
+      "photo_url": null,
+      "updated_at": "2026-11-15T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "[DEMO] Kedai Bakmi Utara",
+      "address": "Alamat simulasi 03, Yogyakarta",
+      "city": "Yogyakarta",
+      "location": {
+        "latitude": -7.78,
+        "longitude": 110.37
+      },
+      "opening_hours": "Contoh: Selasa-Minggu 17.00-22.00 WIB",
+      "timezone": "Asia/Jakarta",
+      "price_range": {
+        "min": 22000,
+        "max": 23000,
+        "currency": "IDR"
+      },
+      "is_verified": false,
+      "is_demo": true,
+      "photo_url": null,
+      "updated_at": "2026-11-15T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "[DEMO] Warung Sate Timur",
+      "address": "Alamat simulasi 02, Yogyakarta",
+      "city": "Yogyakarta",
+      "location": {
+        "latitude": -7.8,
+        "longitude": 110.38
+      },
+      "opening_hours": "Contoh: Senin-Sabtu 11.00-21.00 WIB",
+      "timezone": "Asia/Jakarta",
+      "price_range": {
+        "min": 5000,
+        "max": 30000,
+        "currency": "IDR"
+      },
+      "is_verified": false,
+      "is_demo": true,
+      "photo_url": null,
+      "updated_at": "2026-11-15T00:00:00Z"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 20,
+    "total": 4,
+    "total_pages": 1
+  }
+}

@@ -1,0 +1,848 @@
+[
+  {
+    "id": 1,
+    "name": "[DEMO] Dapur Gudeg Selatan",
+    "address": "Alamat simulasi 01, Yogyakarta",
+    "city": "Yogyakarta",
+    "location": {
+      "latitude": -7.805,
+      "longitude": 110.365
+    },
+    "opening_hours": "Contoh: Senin-Minggu 08.00-20.00 WIB",
+    "timezone": "Asia/Jakarta",
+    "is_demo": true,
+    "is_verified": false,
+    "photo_url": null,
+    "price_range": {
+      "min": 18000,
+      "max": 25000,
+      "currency": "IDR"
+    },
+    "menus": [
+      {
+        "id": 1,
+        "name": "Gudeg porsi contoh",
+        "price": {
+          "amount": 25000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring simulasi",
+        "food": {
+          "name": "Gudeg",
+          "origin_region": "Yogyakarta",
+          "cultural_story": "Contoh kolom cerita gudeg. Isi dengan narasi bersumber sebelum publikasi."
+        },
+        "nutrition": null
+      },
+      {
+        "id": 2,
+        "name": "Paket nasi contoh",
+        "price": {
+          "amount": 18000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring simulasi",
+        "food": {
+          "name": "Nasi lauk",
+          "origin_region": "Yogyakarta",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "[DEMO] Warung Sate Timur",
+    "address": "Alamat simulasi 02, Yogyakarta",
+    "city": "Yogyakarta",
+    "location": {
+      "latitude": -7.8,
+      "longitude": 110.38
+    },
+    "opening_hours": "Contoh: Senin-Sabtu 11.00-21.00 WIB",
+    "timezone": "Asia/Jakarta",
+    "is_demo": true,
+    "is_verified": false,
+    "photo_url": null,
+    "price_range": {
+      "min": 5000,
+      "max": 30000,
+      "currency": "IDR"
+    },
+    "menus": [
+      {
+        "id": 3,
+        "name": "Sate porsi contoh",
+        "price": {
+          "amount": 30000,
+          "currency": "IDR"
+        },
+        "portion": "10 tusuk simulasi",
+        "food": {
+          "name": "Sate",
+          "origin_region": "Yogyakarta",
+          "cultural_story": "Contoh kolom cerita sate. Data ini belum diverifikasi."
+        },
+        "nutrition": null
+      },
+      {
+        "id": 4,
+        "name": "Nasi putih contoh",
+        "price": {
+          "amount": 5000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring simulasi",
+        "food": {
+          "name": "Nasi putih",
+          "origin_region": "Yogyakarta",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "[DEMO] Kedai Bakmi Utara",
+    "address": "Alamat simulasi 03, Yogyakarta",
+    "city": "Yogyakarta",
+    "location": {
+      "latitude": -7.78,
+      "longitude": 110.37
+    },
+    "opening_hours": "Contoh: Selasa-Minggu 17.00-22.00 WIB",
+    "timezone": "Asia/Jakarta",
+    "is_demo": true,
+    "is_verified": false,
+    "photo_url": null,
+    "price_range": {
+      "min": 22000,
+      "max": 23000,
+      "currency": "IDR"
+    },
+    "menus": [
+      {
+        "id": 5,
+        "name": "Bakmi rebus contoh",
+        "price": {
+          "amount": 22000,
+          "currency": "IDR"
+        },
+        "portion": "1 mangkuk simulasi",
+        "food": {
+          "name": "Bakmi",
+          "origin_region": "Yogyakarta",
+          "cultural_story": "Contoh kolom cerita bakmi. Ganti dengan informasi yang telah ditinjau pengelola."
+        },
+        "nutrition": null
+      },
+      {
+        "id": 6,
+        "name": "Bakmi goreng contoh",
+        "price": {
+          "amount": 23000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring simulasi",
+        "food": {
+          "name": "Bakmi",
+          "origin_region": "Yogyakarta",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "[DEMO] Angkringan Barat",
+    "address": "Alamat simulasi 04, Yogyakarta",
+    "city": "Yogyakarta",
+    "location": {
+      "latitude": -7.795,
+      "longitude": 110.35
+    },
+    "opening_hours": "Contoh: Senin-Minggu 18.00-23.00 WIB",
+    "timezone": "Asia/Jakarta",
+    "is_demo": true,
+    "is_verified": false,
+    "photo_url": null,
+    "price_range": {
+      "min": 5000,
+      "max": 6000,
+      "currency": "IDR"
+    },
+    "menus": [
+      {
+        "id": 7,
+        "name": "Nasi bungkus contoh",
+        "price": {
+          "amount": 6000,
+          "currency": "IDR"
+        },
+        "portion": "1 bungkus simulasi",
+        "food": {
+          "name": "Nasi bungkus",
+          "origin_region": "Yogyakarta",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 8,
+        "name": "Minuman contoh",
+        "price": {
+          "amount": 5000,
+          "currency": "IDR"
+        },
+        "portion": "1 gelas simulasi",
+        "food": {
+          "name": "Minuman",
+          "origin_region": "Yogyakarta",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "[DEMO] Warung Rawon Tunjungan",
+    "address": "Titik simulasi, Surabaya",
+    "city": "Surabaya",
+    "location": {
+      "latitude": -7.2602,
+      "longitude": 112.7416
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Jakarta",
+    "price_range": {
+      "min": 23000,
+      "max": 29000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 150,
+        "name": "Rawon",
+        "price": {
+          "amount": 29000,
+          "currency": "IDR"
+        },
+        "portion": "1 mangkuk",
+        "food": {
+          "name": "Rawon",
+          "origin_region": "Surabaya",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 151,
+        "name": "Rujak Cingur",
+        "price": {
+          "amount": 23000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring",
+        "food": {
+          "name": "Rujak Cingur",
+          "origin_region": "Surabaya",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "[DEMO] Kedai Rawon Peneleh",
+    "address": "Titik simulasi, Surabaya",
+    "city": "Surabaya",
+    "location": {
+      "latitude": -7.2546,
+      "longitude": 112.7394
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Jakarta",
+    "price_range": {
+      "min": 6000,
+      "max": 26000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 160,
+        "name": "Rawon",
+        "price": {
+          "amount": 26000,
+          "currency": "IDR"
+        },
+        "portion": "1 mangkuk",
+        "food": {
+          "name": "Rawon",
+          "origin_region": "Surabaya",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 161,
+        "name": "Es teh",
+        "price": {
+          "amount": 6000,
+          "currency": "IDR"
+        },
+        "portion": "1 gelas",
+        "food": {
+          "name": "Es teh",
+          "origin_region": "Surabaya",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "[DEMO] Dapur Pempek Seberang",
+    "address": "Titik simulasi, Palembang",
+    "city": "Palembang",
+    "location": {
+      "latitude": -2.9913,
+      "longitude": 104.7614
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Jakarta",
+    "price_range": {
+      "min": 15000,
+      "max": 18000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 170,
+        "name": "Pempek",
+        "price": {
+          "amount": 18000,
+          "currency": "IDR"
+        },
+        "portion": "1 porsi",
+        "food": {
+          "name": "Pempek",
+          "origin_region": "Palembang",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 171,
+        "name": "Tekwan",
+        "price": {
+          "amount": 15000,
+          "currency": "IDR"
+        },
+        "portion": "1 mangkuk",
+        "food": {
+          "name": "Tekwan",
+          "origin_region": "Palembang",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "[DEMO] Kedai Tekwan Musi",
+    "address": "Titik simulasi, Palembang",
+    "city": "Palembang",
+    "location": {
+      "latitude": -2.982,
+      "longitude": 104.7488
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Jakarta",
+    "price_range": {
+      "min": 17000,
+      "max": 20000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 180,
+        "name": "Tekwan",
+        "price": {
+          "amount": 17000,
+          "currency": "IDR"
+        },
+        "portion": "1 mangkuk",
+        "food": {
+          "name": "Tekwan",
+          "origin_region": "Palembang",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 181,
+        "name": "Pempek",
+        "price": {
+          "amount": 20000,
+          "currency": "IDR"
+        },
+        "portion": "1 porsi",
+        "food": {
+          "name": "Pempek",
+          "origin_region": "Palembang",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "[DEMO] Rumah Makan Rendang Ganting",
+    "address": "Titik simulasi, Padang",
+    "city": "Padang",
+    "location": {
+      "latitude": -0.9551,
+      "longitude": 100.3668
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Jakarta",
+    "price_range": {
+      "min": 25000,
+      "max": 27000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 190,
+        "name": "Rendang",
+        "price": {
+          "amount": 27000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring",
+        "food": {
+          "name": "Rendang",
+          "origin_region": "Padang",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 191,
+        "name": "Sate Padang",
+        "price": {
+          "amount": 25000,
+          "currency": "IDR"
+        },
+        "portion": "1 porsi",
+        "food": {
+          "name": "Sate Padang",
+          "origin_region": "Padang",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "[DEMO] Dapur Rendang Pondok",
+    "address": "Titik simulasi, Padang",
+    "city": "Padang",
+    "location": {
+      "latitude": -0.9505,
+      "longitude": 100.3595
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Jakarta",
+    "price_range": {
+      "min": 6000,
+      "max": 31000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 200,
+        "name": "Rendang",
+        "price": {
+          "amount": 31000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring",
+        "food": {
+          "name": "Rendang",
+          "origin_region": "Padang",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 201,
+        "name": "Es teh",
+        "price": {
+          "amount": 6000,
+          "currency": "IDR"
+        },
+        "portion": "1 gelas",
+        "food": {
+          "name": "Es teh",
+          "origin_region": "Padang",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "[DEMO] Warung Sate Lilit Renon",
+    "address": "Titik simulasi, Denpasar",
+    "city": "Denpasar",
+    "location": {
+      "latitude": -8.6692,
+      "longitude": 115.2388
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Makassar",
+    "price_range": {
+      "min": 26000,
+      "max": 29000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 210,
+        "name": "Sate Lilit",
+        "price": {
+          "amount": 26000,
+          "currency": "IDR"
+        },
+        "portion": "4 tusuk",
+        "food": {
+          "name": "Sate Lilit",
+          "origin_region": "Denpasar",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 211,
+        "name": "Nasi Campur Bali",
+        "price": {
+          "amount": 29000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring",
+        "food": {
+          "name": "Nasi Campur Bali",
+          "origin_region": "Denpasar",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "[DEMO] Kedai Nasi Campur Bali Dauh Puri",
+    "address": "Titik simulasi, Denpasar",
+    "city": "Denpasar",
+    "location": {
+      "latitude": -8.6567,
+      "longitude": 115.213
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Makassar",
+    "price_range": {
+      "min": 25000,
+      "max": 27000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 220,
+        "name": "Nasi Campur Bali",
+        "price": {
+          "amount": 27000,
+          "currency": "IDR"
+        },
+        "portion": "1 piring",
+        "food": {
+          "name": "Nasi Campur Bali",
+          "origin_region": "Denpasar",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 221,
+        "name": "Sate Lilit",
+        "price": {
+          "amount": 25000,
+          "currency": "IDR"
+        },
+        "portion": "4 tusuk",
+        "food": {
+          "name": "Sate Lilit",
+          "origin_region": "Denpasar",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "[DEMO] Dapur Coto Somba Opu",
+    "address": "Titik simulasi, Makassar",
+    "city": "Makassar",
+    "location": {
+      "latitude": -5.1384,
+      "longitude": 119.4085
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Makassar",
+    "price_range": {
+      "min": 14000,
+      "max": 28000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 230,
+        "name": "Coto Makassar",
+        "price": {
+          "amount": 28000,
+          "currency": "IDR"
+        },
+        "portion": "1 mangkuk",
+        "food": {
+          "name": "Coto Makassar",
+          "origin_region": "Makassar",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 231,
+        "name": "Pisang Epe",
+        "price": {
+          "amount": 14000,
+          "currency": "IDR"
+        },
+        "portion": "1 porsi",
+        "food": {
+          "name": "Pisang Epe",
+          "origin_region": "Makassar",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "[DEMO] Kedai Pisang Epe Losari",
+    "address": "Titik simulasi, Makassar",
+    "city": "Makassar",
+    "location": {
+      "latitude": -5.1469,
+      "longitude": 119.4082
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Makassar",
+    "price_range": {
+      "min": 14000,
+      "max": 17000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 240,
+        "name": "Pisang Epe",
+        "price": {
+          "amount": 17000,
+          "currency": "IDR"
+        },
+        "portion": "1 porsi",
+        "food": {
+          "name": "Pisang Epe",
+          "origin_region": "Makassar",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 241,
+        "name": "Roti Oles Cokelat",
+        "price": {
+          "amount": 14000,
+          "currency": "IDR"
+        },
+        "portion": "1 porsi",
+        "food": {
+          "name": "Roti Oles Cokelat",
+          "origin_region": "Makassar",
+          "cultural_story": null
+        },
+        "nutrition": null,
+        "nutrition_reference": {
+          "label": "selai cokelat (komponen olesan)",
+          "basis": "100 g",
+          "profile": {
+            "energy_kcal": 535,
+            "protein_g": 6,
+            "carbohydrate_g": 58,
+            "fat_g": 31
+          },
+          "candidate_barcodes": [
+            "3017620422003",
+            "3017620405035"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "[DEMO] Warung Papeda Batu Merah",
+    "address": "Titik simulasi, Ambon",
+    "city": "Ambon",
+    "location": {
+      "latitude": -3.6914,
+      "longitude": 128.1917
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Jayapura",
+    "price_range": {
+      "min": 28000,
+      "max": 30000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 250,
+        "name": "Papeda",
+        "price": {
+          "amount": 30000,
+          "currency": "IDR"
+        },
+        "portion": "1 porsi",
+        "food": {
+          "name": "Papeda",
+          "origin_region": "Ambon",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 251,
+        "name": "Ikan kuah kuning",
+        "price": {
+          "amount": 28000,
+          "currency": "IDR"
+        },
+        "portion": "1 mangkuk",
+        "food": {
+          "name": "Ikan kuah kuning",
+          "origin_region": "Ambon",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "[DEMO] Dapur Papeda Mardika",
+    "address": "Titik simulasi, Ambon",
+    "city": "Ambon",
+    "location": {
+      "latitude": -3.6932,
+      "longitude": 128.1802
+    },
+    "opening_hours": null,
+    "timezone": "Asia/Jayapura",
+    "price_range": {
+      "min": 10000,
+      "max": 28000,
+      "currency": "IDR"
+    },
+    "is_verified": false,
+    "is_demo": true,
+    "photo_url": null,
+    "menus": [
+      {
+        "id": 260,
+        "name": "Papeda",
+        "price": {
+          "amount": 28000,
+          "currency": "IDR"
+        },
+        "portion": "1 porsi",
+        "food": {
+          "name": "Papeda",
+          "origin_region": "Ambon",
+          "cultural_story": null
+        },
+        "nutrition": null
+      },
+      {
+        "id": 261,
+        "name": "Kopi",
+        "price": {
+          "amount": 10000,
+          "currency": "IDR"
+        },
+        "portion": "1 cangkir",
+        "food": {
+          "name": "Kopi",
+          "origin_region": "Ambon",
+          "cultural_story": null
+        },
+        "nutrition": null
+      }
+    ]
+  }
+]
