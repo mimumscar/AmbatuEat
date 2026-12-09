@@ -12,7 +12,6 @@ import {
   T,
   Wrap,
   c,
-  clean,
   gudegCover,
   photos,
 } from "./ui";
@@ -331,17 +330,6 @@ export function Profile({ navigation: n }) {
       />
       <Button alt disabled={!a.ready || weightInput == null} onPress={saveWeight}>Simpan berat badan</Button>
       {!!weightMessage && <T accessibilityLiveRegion="polite">{weightMessage}</T>}
-      <Label>Tempat tersimpan</Label>
-      {a.list
-        .filter((p) => a.prefs.saved.includes(p.id))
-        .map((p) => (
-          <Row
-            key={p.id}
-            name={clean(p.name)}
-            onPress={() => n.navigate("Tempat", { id: p.id })}
-          />
-        ))}
-      {!a.prefs.saved.length && <T>Simpan tempat dari halaman detailnya.</T>}
       <Button alt onPress={() => n.navigate("Kredit")}>
         Sumber foto dan peta
       </Button>

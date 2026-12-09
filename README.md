@@ -6,10 +6,10 @@ AmbatuEat menyediakan layanan wisata kuliner jalan kaki. Pengguna dapat membaca 
 
 - Base API: https://pawpaw.stei.fun/api/v1
 - Pemeriksaan layanan: https://pawpaw.stei.fun/api/health
-- Dokumentasi interaktif: https://pawpaw.stei.fun/docs
-- Kontrak OpenAPI: https://pawpaw.stei.fun/openapi.json
+- Dokumentasi interaktif: https://pawpaw.stei.fun/api/docs
+- Kontrak OpenAPI: https://pawpaw.stei.fun/api/openapi.json
 
-Path /api sendiri tidak menyediakan halaman indeks. Gunakan /api/health atau /docs untuk pemeriksaan. Ketersediaan layanan mengikuti kondisi jaringan dan STB.
+Path /api sendiri tidak menyediakan halaman indeks. Gunakan /api/health atau /api/docs untuk pemeriksaan. Ketersediaan layanan mengikuti kondisi jaringan dan STB.
 
 ## Arsitektur deployment
 

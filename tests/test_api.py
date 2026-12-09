@@ -1,4 +1,4 @@
-import os,tempfile,unittest
+import base64,os,tempfile,unittest
 from pathlib import Path
 os.environ.update(ADMIN_PASSWORD='admin-password-uji-1234',DEMO_PASSWORD='demo-password-uji-1234',MOVE_API_KEY='move-key-uji-12345678901234567890',FOOD_API_KEY='food-key-uji-12345678901234567890')
 from fastapi.testclient import TestClient
@@ -13,6 +13,57 @@ class DomainTests(unittest.TestCase):
             return {'Authorization':'Bearer '+token}
         self.admin=login('admin');self.demo=login('demo')
     def tearDown(self):self.client.__exit__(None,None,None);self.temp.cleanup()
+    def test_admin_publishes_mobile_content(self):
+        dish = {
+            "name": "Kerak Telor Uji", "region": "Jakarta", "group": "Jajanan",
+            "story": "Cerita hidangan untuk pengujian.",
+            "variants": [{"id": "porsi", "name": "Satu porsi", "portion_quantity": 1,
+                          "portion_unit": "porsi", "source": "Pengelola"}],
+        }
+        place = {"name": "Kedai Uji", "city": "Jakarta", "address": "Jalan Uji",
+                 "latitude": -6.2, "longitude": 106.8, "food_name": dish["name"], "price": 18000}
+        trail = {"title": "Jalur Jakarta Uji", "area": "Jakarta", "distance_m": 500, "stops": [
+            {"id": "a", "place_name": place["name"], "latitude": -6.2, "longitude": 106.8},
+            {"id": "b", "place_name": "Kedai lain", "latitude": -6.201, "longitude": 106.801},
+        ]}
+        for endpoint, payload in [
+            ("regional-foods", dish), ("restaurants", place), ("trails?publish_now=true", trail)
+        ]:
+            path = "/api/v1/admin/" + endpoint
+            self.assertEqual(self.client.post(path, json=payload).status_code, 401)
+            self.assertEqual(self.client.post(path, json=payload, headers=self.demo).status_code, 403)
+            response = self.client.post(path, json=payload, headers=self.admin)
+            self.assertEqual(response.status_code, 201, response.text)
+        self.assertEqual(self.client.get("/api/v1/catalog/dishes").json()["data"][0]["name"], dish["name"])
+        marker = self.client.get("/api/restaurants").json()["data"][0]
+        self.assertEqual(marker["food_names"], [dish["name"]])
+        details = self.client.get(f"/api/restaurants/{marker['id']}").json()["data"]
+        self.assertEqual(details["menus"][0]["food"]["cultural_story"], dish["story"])
+        published = self.client.get("/api/v1/walking-trails?area=Jakarta", headers=self.demo)
+        self.assertEqual(published.json()["data"][0]["title"], trail["title"])
+
+    def test_admin_updates_and_hides_seeded_dish_with_photo(self):
+        dishes = self.client.get("/api/v1/catalog/dishes").json()
+        self.assertTrue(dishes["managed"])
+        dish = next(row for row in dishes["data"] if row["id"] == "catalog-gudeg")
+        photo = b"\xff\xd8\xff\xe0\x00\x02\xff\xd9"
+        dish.update(name="Gudeg Uji", photo_jpeg=base64.b64encode(photo).decode())
+        path = "/api/v1/admin/regional-foods/" + dish["id"]
+        self.assertEqual(self.client.put(path, json=dish, headers=self.demo).status_code, 403)
+        result = self.client.put(path, json=dish, headers=self.admin)
+        self.assertEqual(result.status_code, 200)
+        saved = result.json()["data"]
+        self.assertEqual(saved["asset_name"], "Gudeg")
+        image = self.client.get(saved["photo_url"])
+        self.assertEqual(image.headers["content-type"], "image/jpeg")
+        self.assertEqual(image.content, photo)
+        self.assertEqual(self.client.delete(path, headers=self.demo).status_code, 403)
+        self.assertEqual(self.client.delete(path, headers=self.admin).status_code, 200)
+        main.init()
+        visible = self.client.get("/api/v1/catalog/dishes").json()["data"]
+        self.assertNotIn(dish["id"], {row["id"] for row in visible})
+        self.assertEqual(self.client.get("/api/v1/regional-foods/" + dish["id"], headers=self.demo).status_code, 200)
+
     def test_journey_rules_and_ownership(self):
         jid=self.client.post('/api/v1/journeys',headers=self.demo,json={'version_id':'trail-demo-v1'}).json()['data']['id']
         path='/api/v1/journeys/'+jid

@@ -217,7 +217,7 @@ export default function MapPanel({
           fontSize: 11,
         }}
       >
-        Skema lokasi · pratinjau web
+        Skema lokasi
       </T>
     </View>
   );

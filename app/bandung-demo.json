@@ -1,0 +1,306 @@
+{
+  "dishes": [
+    {
+      "id": "catalog-batagor",
+      "name": "Batagor",
+      "region": "Bandung",
+      "group": "Jajanan",
+      "story": "Batagor, singkatan dari bakso tahu goreng, dikenal sebagai jajanan Bandung. Adonan ikan mengisi tahu atau kulit pangsit, lalu digoreng sampai renyah.\n\nPotongannya biasa disiram bumbu kacang dan diberi kecap manis serta perasan jeruk limau.",
+      "asset_name": "Batagor",
+      "variants": [
+        {
+          "id": "porsi",
+          "name": "Porsi reguler",
+          "portion_quantity": 1,
+          "portion_unit": "porsi",
+          "nutrition": null,
+          "nutrition_status": "unavailable",
+          "source": "AmbatuEat"
+        }
+      ]
+    },
+    {
+      "id": "catalog-siomay-bandung",
+      "name": "Siomay Bandung",
+      "region": "Bandung",
+      "group": "Jajanan",
+      "story": "Siomay Bandung memakai adonan ikan yang dikukus. Sepiring siomay dapat berisi tahu, kentang, kol, atau telur rebus.\n\nBumbu kacang menyatukan aneka isi piring. Kecap manis dan jeruk limau bisa ditambahkan sesuai selera.",
+      "asset_name": "Siomay Bandung",
+      "variants": [
+        {
+          "id": "porsi",
+          "name": "Porsi reguler",
+          "portion_quantity": 1,
+          "portion_unit": "porsi",
+          "nutrition": null,
+          "nutrition_status": "unavailable",
+          "source": "AmbatuEat"
+        }
+      ]
+    },
+    {
+      "id": "catalog-mi-kocok",
+      "name": "Mi Kocok",
+      "region": "Bandung",
+      "group": "Makanan berat",
+      "story": "Mi kocok Bandung biasanya disajikan dengan taoge, kikil sapi, dan kuah kaldu. Nama hidangan ini merujuk pada cara mi dikocok dalam saringan saat dipanaskan.\n\nDaun bawang dan bawang goreng biasa ditaburkan terakhir. Perasan jeruk nipis memberi rasa segar pada kuah.",
+      "asset_name": "Mi Kocok",
+      "variants": [
+        {
+          "id": "porsi",
+          "name": "Porsi reguler",
+          "portion_quantity": 1,
+          "portion_unit": "porsi",
+          "nutrition": null,
+          "nutrition_status": "unavailable",
+          "source": "AmbatuEat"
+        }
+      ]
+    },
+    {
+      "id": "catalog-seblak",
+      "name": "Seblak",
+      "region": "Bandung",
+      "group": "Jajanan",
+      "story": "Seblak basah memakai kerupuk yang dilunakkan dan dimasak dengan bumbu. Kencur memberi aroma khas pada kuahnya.\n\nTelur, sayuran, mi, atau boga bahari bisa menjadi pelengkap. Isi dan tingkat pedasnya berbeda menurut penjual.",
+      "asset_name": "Seblak",
+      "variants": [
+        {
+          "id": "porsi",
+          "name": "Porsi reguler",
+          "portion_quantity": 1,
+          "portion_unit": "porsi",
+          "nutrition": null,
+          "nutrition_status": "unavailable",
+          "source": "AmbatuEat"
+        }
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": 90101,
+      "name": "[DEMO] Kedai Batagor Braga",
+      "address": "Titik simulasi, Koridor Jalan Braga, Bandung",
+      "city": "Bandung",
+      "location": {
+        "latitude": -6.9188,
+        "longitude": 107.6095
+      },
+      "opening_hours": "Jam simulasi 10.00–20.00 WIB",
+      "timezone": "Asia/Jakarta",
+      "is_demo": true,
+      "is_verified": false,
+      "photo_url": null,
+      "food_names": [
+        "Batagor",
+        "Siomay Bandung"
+      ],
+      "price_range": {
+        "min": 15000,
+        "max": 18000,
+        "currency": "IDR"
+      },
+      "menus": [
+        {
+          "id": 1,
+          "name": "Batagor",
+          "price": {
+            "amount": 18000,
+            "currency": "IDR"
+          },
+          "portion": "1 porsi",
+          "food": {
+            "name": "Batagor",
+            "origin_region": "Bandung",
+            "cultural_story": "Batagor, singkatan dari bakso tahu goreng, dikenal sebagai jajanan Bandung. Adonan ikan mengisi tahu atau kulit pangsit, lalu digoreng sampai renyah.\n\nPotongannya biasa disiram bumbu kacang dan diberi kecap manis serta perasan jeruk limau."
+          },
+          "nutrition": null
+        },
+        {
+          "id": 2,
+          "name": "Siomay Bandung",
+          "price": {
+            "amount": 15000,
+            "currency": "IDR"
+          },
+          "portion": "1 porsi",
+          "food": {
+            "name": "Siomay Bandung",
+            "origin_region": "Bandung",
+            "cultural_story": "Siomay Bandung memakai adonan ikan yang dikukus. Sepiring siomay dapat berisi tahu, kentang, kol, atau telur rebus.\n\nBumbu kacang menyatukan aneka isi piring. Kecap manis dan jeruk limau bisa ditambahkan sesuai selera."
+          },
+          "nutrition": null
+        }
+      ]
+    },
+    {
+      "id": 90102,
+      "name": "[DEMO] Warung Mi Kocok Cikapundung",
+      "address": "Titik simulasi, Sekitar Jalan Cikapundung Timur, Bandung",
+      "city": "Bandung",
+      "location": {
+        "latitude": -6.9214,
+        "longitude": 107.6094
+      },
+      "opening_hours": "Jam simulasi 10.00–20.00 WIB",
+      "timezone": "Asia/Jakarta",
+      "is_demo": true,
+      "is_verified": false,
+      "photo_url": null,
+      "food_names": [
+        "Mi Kocok",
+        "Batagor"
+      ],
+      "price_range": {
+        "min": 17000,
+        "max": 26000,
+        "currency": "IDR"
+      },
+      "menus": [
+        {
+          "id": 1,
+          "name": "Mi Kocok",
+          "price": {
+            "amount": 26000,
+            "currency": "IDR"
+          },
+          "portion": "1 porsi",
+          "food": {
+            "name": "Mi Kocok",
+            "origin_region": "Bandung",
+            "cultural_story": "Mi kocok Bandung biasanya disajikan dengan taoge, kikil sapi, dan kuah kaldu. Nama hidangan ini merujuk pada cara mi dikocok dalam saringan saat dipanaskan.\n\nDaun bawang dan bawang goreng biasa ditaburkan terakhir. Perasan jeruk nipis memberi rasa segar pada kuah."
+          },
+          "nutrition": null
+        },
+        {
+          "id": 2,
+          "name": "Batagor",
+          "price": {
+            "amount": 17000,
+            "currency": "IDR"
+          },
+          "portion": "1 porsi",
+          "food": {
+            "name": "Batagor",
+            "origin_region": "Bandung",
+            "cultural_story": "Batagor, singkatan dari bakso tahu goreng, dikenal sebagai jajanan Bandung. Adonan ikan mengisi tahu atau kulit pangsit, lalu digoreng sampai renyah.\n\nPotongannya biasa disiram bumbu kacang dan diberi kecap manis serta perasan jeruk limau."
+          },
+          "nutrition": null
+        }
+      ]
+    },
+    {
+      "id": 90103,
+      "name": "[DEMO] Dapur Seblak Asia Afrika",
+      "address": "Titik simulasi, Koridor Jalan Asia Afrika, Bandung",
+      "city": "Bandung",
+      "location": {
+        "latitude": -6.9213,
+        "longitude": 107.6125
+      },
+      "opening_hours": "Jam simulasi 10.00–20.00 WIB",
+      "timezone": "Asia/Jakarta",
+      "is_demo": true,
+      "is_verified": false,
+      "photo_url": null,
+      "food_names": [
+        "Seblak",
+        "Siomay Bandung"
+      ],
+      "price_range": {
+        "min": 16000,
+        "max": 19000,
+        "currency": "IDR"
+      },
+      "menus": [
+        {
+          "id": 1,
+          "name": "Seblak",
+          "price": {
+            "amount": 19000,
+            "currency": "IDR"
+          },
+          "portion": "1 porsi",
+          "food": {
+            "name": "Seblak",
+            "origin_region": "Bandung",
+            "cultural_story": "Seblak basah memakai kerupuk yang dilunakkan dan dimasak dengan bumbu. Kencur memberi aroma khas pada kuahnya.\n\nTelur, sayuran, mi, atau boga bahari bisa menjadi pelengkap. Isi dan tingkat pedasnya berbeda menurut penjual."
+          },
+          "nutrition": null
+        },
+        {
+          "id": 2,
+          "name": "Siomay Bandung",
+          "price": {
+            "amount": 16000,
+            "currency": "IDR"
+          },
+          "portion": "1 porsi",
+          "food": {
+            "name": "Siomay Bandung",
+            "origin_region": "Bandung",
+            "cultural_story": "Siomay Bandung memakai adonan ikan yang dikukus. Sepiring siomay dapat berisi tahu, kentang, kol, atau telur rebus.\n\nBumbu kacang menyatukan aneka isi piring. Kecap manis dan jeruk limau bisa ditambahkan sesuai selera."
+          },
+          "nutrition": null
+        }
+      ]
+    },
+    {
+      "id": 90104,
+      "name": "[DEMO] Gerai Siomay Alun-Alun",
+      "address": "Titik simulasi, Sekitar Alun-Alun Bandung, Bandung",
+      "city": "Bandung",
+      "location": {
+        "latitude": -6.92195,
+        "longitude": 107.60695
+      },
+      "opening_hours": "Jam simulasi 10.00–20.00 WIB",
+      "timezone": "Asia/Jakarta",
+      "is_demo": true,
+      "is_verified": false,
+      "photo_url": null,
+      "food_names": [
+        "Siomay Bandung",
+        "Batagor"
+      ],
+      "price_range": {
+        "min": 16000,
+        "max": 20000,
+        "currency": "IDR"
+      },
+      "menus": [
+        {
+          "id": 1,
+          "name": "Siomay Bandung",
+          "price": {
+            "amount": 16000,
+            "currency": "IDR"
+          },
+          "portion": "1 porsi",
+          "food": {
+            "name": "Siomay Bandung",
+            "origin_region": "Bandung",
+            "cultural_story": "Siomay Bandung memakai adonan ikan yang dikukus. Sepiring siomay dapat berisi tahu, kentang, kol, atau telur rebus.\n\nBumbu kacang menyatukan aneka isi piring. Kecap manis dan jeruk limau bisa ditambahkan sesuai selera."
+          },
+          "nutrition": null
+        },
+        {
+          "id": 2,
+          "name": "Batagor",
+          "price": {
+            "amount": 20000,
+            "currency": "IDR"
+          },
+          "portion": "1 porsi",
+          "food": {
+            "name": "Batagor",
+            "origin_region": "Bandung",
+            "cultural_story": "Batagor, singkatan dari bakso tahu goreng, dikenal sebagai jajanan Bandung. Adonan ikan mengisi tahu atau kulit pangsit, lalu digoreng sampai renyah.\n\nPotongannya biasa disiram bumbu kacang dan diberi kecap manis serta perasan jeruk limau."
+          },
+          "nutrition": null
+        }
+      ]
+    }
+  ]
+}
