@@ -804,28 +804,6 @@ export function DetailTrail({ navigation: n, route }) {
   const active = progress?.status === "active";
   const visited = progress?.visits || [];
   const [confirmCancel, setConfirmCancel] = useState(false);
-  const [confirmDelete, setConfirmDelete] = useState(false);
-
-  async function deleteDraft() {
-    if (busy || !a.ready) return;
-    wait(true);
-    error("");
-    try {
-      await a.edit((prefs) => {
-        const draftProgress = { ...prefs.draftProgress };
-        delete draftProgress[t.id];
-        return {
-          drafts: prefs.drafts.filter((item) => item.id !== t.id),
-          draftProgress,
-        };
-      });
-      n.goBack();
-    } catch {
-      error("Jalur belum terhapus. Coba lagi.");
-    } finally {
-      wait(false);
-    }
-  }
 
   async function changeProgress(transform) {
     if (busy || !a.ready) return;
@@ -988,17 +966,6 @@ export function DetailTrail({ navigation: n, route }) {
             >
               Edit atau tambah tempat
             </Button>
-            {confirmDelete ? (
-              <Panel>
-                <T>Hapus jalur ini beserta progresnya dari perangkat?</T>
-                <Wrap>
-                  <Button compact alt disabled={busy} onPress={() => setConfirmDelete(false)}>Batal</Button>
-                  <Button compact tone="danger" disabled={busy || !a.ready} onPress={deleteDraft}>Ya, hapus jalur</Button>
-                </Wrap>
-              </Panel>
-            ) : (
-              <Button alt tone="danger" disabled={busy} onPress={() => setConfirmDelete(true)}>Hapus jalur pribadi</Button>
-            )}
           </>
         ))}
       {!!err && <Banner text={err} />}
