@@ -1,10 +1,19 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { View, Text } from "react-native";
+import { View, Text, Platform } from "react-native";
+import Constants from "expo-constants";
+import SchematicMap from "./MapPanel.web";
 import FoodPin, { groupPlaces } from "./FoodPin";
 import MapView, { Callout, Marker, Polyline } from "react-native-maps";
 import { clean, priceLabel } from "./ui";
 
-export default function MapPanel({
+export default function MapPanel(props) {
+  if (Platform.OS === "android" && Constants.executionEnvironment !== "storeClient" && !Constants.expoConfig?.extra?.hasAndroidMapsKey) {
+    return <SchematicMap {...props} />;
+  }
+  return <NativeMap {...props} />;
+}
+
+function NativeMap({
   points,
   onPick,
   center,

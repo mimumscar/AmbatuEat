@@ -9,7 +9,11 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "id.ambatueat.mobile"
+      "package": "id.ambatueat.mobile",
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
     },
     "web": {
       "bundler": "metro"
@@ -17,9 +21,18 @@
     "plugins": [
       "expo-font",
       "expo-splash-screen",
-      ["expo-location", {
-        "locationWhenInUsePermission": "AmbatuEat memakai lokasi saat aplikasi terbuka untuk menemukan tempat makan terdekat."
-      }]
-    ]
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "AmbatuEat memakai lokasi saat aplikasi terbuka untuk menemukan tempat makan terdekat."
+        }
+      ],
+      "./withAndroidReleaseConfig.js"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c19319d4-51fc-470a-8473-dfe4077c1078"
+      }
+    }
   }
 }
